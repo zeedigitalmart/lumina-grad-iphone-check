@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumina Grad Studio Demo — Class of 2027</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: #0d1b2e; color: #f5eeda; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 28px 16px 40px; text-align: center; }
+  .brand { letter-spacing: 4px; font-size: 13px; color: #c9a227; text-transform: uppercase; margin-bottom: 10px; }
+  h1 { font-size: clamp(26px, 6vw, 42px); font-weight: 600; line-height: 1.15; }
+  h1 .red { color: #e8b4b8; }
+  .sub { margin: 12px 0 22px; font-size: clamp(15px, 3.5vw, 18px); color: #d8cfae; font-style: italic; }
+  .phone { width: min(92vw, 430px); border: 3px solid #c9a227; border-radius: 36px; padding: 10px; background: #081222; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
+  video { width: 100%; display: block; border-radius: 27px; background: #000; aspect-ratio: 9/16; }
+  .hint { margin-top: 20px; font-size: 15px; color: #d8cfae; }
+  .badge { margin-top: 16px; display: inline-block; border: 1.5px solid #c9a227; color: #f5eeda; border-radius: 999px; padding: 9px 20px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+  footer { margin-top: 28px; font-size: 13px; color: #8fa0b5; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+  <div class="brand">ZeeDigitalMart</div>
+  <h1>Lumina Grad Studio Demo<br><span class="red">Class of 2027</span></h1>
+  <p class="sub">Watch the full invitation with sound</p>
+  <div class="phone">
+    <video src="demo.mp4" controls playsinline preload="metadata"></video>
+  </div>
+  <p class="hint">Tap play — sound on for the full experience.</p>
+  <span class="badge">Just fill the form · No Canva needed</span>
+  <footer>ZEEDIGITALMART</footer>
+</body>
+</html>
